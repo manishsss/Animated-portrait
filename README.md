@@ -13,8 +13,8 @@ A head-and-shoulders photo with clear lighting and a plain or transparent backgr
 
 ## Controls
 
-- Move the pointer: eyes follow it and a soft ripple moves through the portrait.
-- Click: create a ripple.
+- After calibration, move the pointer to make the eyes follow it and create soft ripples.
+- Click to create a ripple.
 - `C`: calibrate the eyes and chin.
 - `D`: show calibration guides.
 - `R`: replay the reveal.

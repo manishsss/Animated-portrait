@@ -1,8 +1,10 @@
-# Animated Portrait
+# Animated Portrait by Manish
 
-**Made by Manish.** Turn a photo into a full-window ASCII portrait that reveals, breathes, blinks, follows the pointer, and moves its hair in a light breeze.
+**Created by Manish** — a full-window ASCII portrait that reveals, breathes, blinks, follows the pointer, and moves its hair in a light breeze.
 
-This is a photo-free starter based on the MIT-licensed [Animated ASCII Portrait](https://github.com/pranjal-samaiya/animated-ASCII-portrait). The included page runs in your browser with plain HTML, CSS, and JavaScript. It has no build step or server, and a photo chosen in the page stays on your computer.
+Built with plain HTML, CSS, and JavaScript, with no build step or server. Choose a photo in the browser and it stays on your computer.
+
+**Find Manish:** GitHub [@manishsss](https://github.com/manishsss) · Instagram [@manishonchain](https://www.instagram.com/manishonchain/) · X [@Web3Manish](https://x.com/Web3Manish)
 
 ## Try it in a minute
 
@@ -118,4 +120,4 @@ The photo must be attached separately; the repository intentionally contains no 
 
 ## Credits and license
 
-**Made by Manish.** The underlying animation engine is adapted from [pranjal-samaiya/animated-ASCII-portrait](https://github.com/pranjal-samaiya/animated-ASCII-portrait), originally by AI With Aarzoo. The code is distributed under the included [MIT license](LICENSE).
+Created by Manish (@manishonchain on Instagram, @Web3Manish on X). The animation engine is adapted from MIT-licensed open-source code; see LICENSE.

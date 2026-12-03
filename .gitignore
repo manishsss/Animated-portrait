@@ -1,0 +1,4 @@
+# Keep locally embedded portraits and personal inputs out of this public repo.
+my-portrait.js
+my-photo.*
+personal-photos/

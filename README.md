@@ -118,6 +118,6 @@ The photo must be attached separately; the repository intentionally contains no 
 4. Each animation frame shifts characters slightly for breathing, hair, gaze, cursor waves, and ripples. Eye characters swap to animate pupils and blinks.
 5. A soft blurred layer, lighting, and grain finish the full-window scene.
 
-## Credits and license
+## License
 
-Created by Manish (@manishonchain on Instagram, @Web3Manish on X). The animation engine is adapted from MIT-licensed open-source code; see LICENSE.
+Created by Manish (@manishonchain on Instagram, @Web3Manish on X). MIT licensed, see LICENSE.
